@@ -12,14 +12,14 @@ let package = Package(
              targets: ["UdentifyFACE"]),  // Point directly to the binary target
      ],
      dependencies: [
-        .package(url: "https://github.com/fraudcom/UdentifyCommons.git", exact: "26.3.0928"),
+        .package(url: "https://github.com/fraudcom/UdentifyCommons.git", exact: "26.4.1023-beta"),
          .package(url: "https://github.com/airbnb/lottie-spm.git", exact: "4.5.0"),
      ],
      targets: [
          .binaryTarget(
              name: "UdentifyFACE",
-             url: "https://api.github.com/repos/fraudcom/mobile/releases/assets/595143504.zip",
-             checksum: "8a2f9578054c80d1eeedbcd73093635983f99a9ea8d14058204095fb93f7f293"
+             url: "https://api.github.com/repos/fraudcom/mobile/releases/assets/677855690.zip",
+             checksum: "967e6255c47de54a170c530c86db0bddfa8face4a9edf689cd6ca231579c1150"
          )
      ]
  )
